@@ -16,6 +16,9 @@ Lenguaje de Programación Python:
 Python es un lenguaje de programación creado por Guido van Rossum en el Centro para las Matemáticas y la Informática (CWI - Holanda) en 1991.
 
 Características del lenguaje Python: 
+## 1.4 Hola Mundo con Python
+![Hola mundo con python](https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/63199/mod_lesson/intro/Snapshot_11.png)
+
 
 - Python es un lenguaje de programación multiparadigma.
 
